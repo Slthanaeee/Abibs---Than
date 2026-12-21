@@ -1,11 +1,13 @@
 import express from "express";
+import { respond } from "./respond/respond.js";
 const app = express()
 const port = 5000
 
-app.get('/', (req, res) => {
-  res.send('Hello World!')
-})
+app.use(express.json());
+
+//ini untuk memanggil crud nya dari respond.js
+respond(app);
 
 app.listen(port, () => {
-  console.log(`Example app listening on port ${port}`)
+  console.log(`server berjalan di port ${port}`)
 })
