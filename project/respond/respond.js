@@ -1,3 +1,4 @@
+import bcrypt from "bcrypt";
 import { mahaSantri } from "../database/data.js";
 
 export const respond = (app) =>{ 
