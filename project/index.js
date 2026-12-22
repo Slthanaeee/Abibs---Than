@@ -1,5 +1,5 @@
 import express from "express";
-import { respond } from "./respond/respond.js";
+import { respond } from "./response/response.js";
 const app = express()
 const port = 5000
 
